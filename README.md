@@ -1,18 +1,8 @@
 # Data and plot notebooks for the paper figures
 
-This directory contains plot-only data and notebooks for Figures 1–14 of the final manuscript.
-Figures 1–8 and 10–14 use Julia 1.12 with CairoMakie; Figure 9 uses Python 3 with NumPy, pandas, Matplotlib, and IPython, matching their original plotting languages.
-Figure 2 was originally a PDFKit schematic with no Python/Julia plotting source; its Julia notebook displays the published diagram asset.
-The Julia dependencies are declared in `Project.toml` and pinned in `Manifest.toml`.
-Python figure 9 was validated with Python 3.11.8, NumPy 1.26.4, pandas 2.1.4, Matplotlib 3.8.0, and IPython 8.20.0.
-Run each `plot.ipynb` from its own figure directory; the figure appears inline.
-Figure 3 tables are coordinates extracted from the final vector PDF; they reproduce the displayed curves, not an independent numerical calculation.
-All tables are already computed plotting coordinates. No numerical solver is included.
-
 | Paper figure | Directory | Source figure | Data files |
 |---|---|---|---:|
 | 1 | `Fig01_angular_cuts` | `angular_overlap_cut_detection_first_panel.pdf` | 1 |
-| 2 | `Fig02_contour_schematic` | `KerrContour.pdf` | 1 |
 | 3 | `Fig03_schwarzschild_waveform` | `Schwarzschild_Direct_Part_TEU_Finite_r.pdf` | 3 |
 | 4 | `Fig04_kerr_fixed_source_waveform` | `waveform_components.pdf` | 3 |
 | 5 | `Fig05_positive_source_kernels` | `kernel_real_axis_vs_contour_with_direct.pdf` | 6 |
