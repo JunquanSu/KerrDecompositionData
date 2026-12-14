@@ -1,0 +1,269 @@
+{
+  "paper": "main.pdf, 2026-12-01",
+  "figures": [
+    {
+      "number": 1,
+      "directory": "Fig01_angular_cuts",
+      "paper_figure": "angular_overlap_cut_detection_first_panel.pdf",
+      "paper_figure_sha256": "684841f4be5ed93e499d8508d3ad8e6d3c4672e0d306b32ab6562cb1e49c0bf6",
+      "data_files": [
+        "cuts.csv"
+      ],
+      "sha256": {
+        "data/cuts.csv": "6a066028b4ea29255238f87a99fea0466a27ace02b5cfea979e8a32899be1728",
+        "plot.ipynb": "c86a962374d78d1cf27aaaf1c8f13e00d38c1dc8a3a9419ee8a7f082fb16ae8f"
+      }
+    },
+    {
+      "number": 2,
+      "directory": "Fig02_contour_schematic",
+      "paper_figure": "KerrContour.pdf",
+      "paper_figure_sha256": "a0bce6af07a9e698385edd7a043c0c9d627c6147c4ed13cbe4e88886ed044f5d",
+      "data_files": [
+        "contour_schematic.png"
+      ],
+      "sha256": {
+        "data/contour_schematic.png": "e43b7c95a8f0c85d4d45ff659809b7d54d44467afe2cba6e20501baa19b86fe5",
+        "plot.ipynb": "593aba272ddb8bb7c466a53d2732f89fff0ff1f135bb20dd5cccdeacb7a0d614"
+      }
+    },
+    {
+      "number": 3,
+      "directory": "Fig03_schwarzschild_waveform",
+      "paper_figure": "Schwarzschild_Direct_Part_TEU_Finite_r.pdf",
+      "paper_figure_sha256": "cfd102dc099b05d56d93a375a0d89b3e4e66cb30ceb61c85526b9e5e588f9765",
+      "data_files": [
+        "direct.csv",
+        "qnm.csv",
+        "simulation.csv"
+      ],
+      "sha256": {
+        "data/direct.csv": "7fa0f1dc005f7e3f8e2a291a9163fd3094be898946e2e008b2a51da89faf5e59",
+        "data/qnm.csv": "992f2cfc0143d8b6da929134de17e3654719c237fd007ecdf627048704f45175",
+        "data/simulation.csv": "158c619442e431e024c4275f968cb2e39519d8393a30eedada1107a0c911d360",
+        "plot.ipynb": "d1afb6f20bc64cc9310edc5cd4e90c4181557137d03d4fcbc2589c9949a50eda"
+      }
+    },
+    {
+      "number": 4,
+      "directory": "Fig04_kerr_fixed_source_waveform",
+      "paper_figure": "waveform_components.pdf",
+      "paper_figure_sha256": "88928840c6e910586f590b82e0c00b7e66508b7bdd07435cc9a065e0da013cec",
+      "data_files": [
+        "direct.csv",
+        "qnm.csv",
+        "simulation.csv"
+      ],
+      "sha256": {
+        "data/direct.csv": "6ed5a483e4a761db63ffdcd6fb4c46d59647dec7330c6ab032821860b7f804e6",
+        "data/qnm.csv": "fe9a94bdf88e18f6e6ac1317c6c2c1783f0f83f6661b58b0128f7e5d2b179ba7",
+        "data/simulation.csv": "c10bed31225d7b8b0d254b825c86978cb2bd625cbb79cdb871e621231aa8ef94",
+        "plot.ipynb": "9e2d56fd4620e93992b111baf86466c6a05f1043384540c7999d4dc2c7dca3a9"
+      }
+    },
+    {
+      "number": 5,
+      "directory": "Fig05_positive_source_kernels",
+      "paper_figure": "kernel_real_axis_vs_contour_with_direct.pdf",
+      "paper_figure_sha256": "1285cbe578ded8649338df630b927beed9848486dc9e3b4a2e4e1f290c563daf",
+      "data_files": [
+        "a0p1_ift_direct.csv",
+        "a0p1_qnm_n41.csv",
+        "a0p4_ift_direct.csv",
+        "a0p4_qnm_n41.csv",
+        "a0p7_ift_direct.csv",
+        "a0p7_qnm_n41.csv"
+      ],
+      "sha256": {
+        "data/a0p1_ift_direct.csv": "e0d22df50fca12042d62f74d509a8dd2acb218da87e5f3db5d5da9541204b97b",
+        "data/a0p1_qnm_n41.csv": "71e69a764cef1bd564a76a6082b1f0026a306c73f07adb353d9ba2a7d19967ec",
+        "data/a0p4_ift_direct.csv": "36b14710e7f10cc3c09026446aa462ff83f98c22fb021ee62308449848a384c1",
+        "data/a0p4_qnm_n41.csv": "91a609797b5f5adf2699adcd9fb84cf26fcc523998409bbf930bb8e225b4e899",
+        "data/a0p7_ift_direct.csv": "b33675d07112f23b87022cdbd06148cfe5203bfe5dd2317213b552cfe55d319a",
+        "data/a0p7_qnm_n41.csv": "9252fe592bf6616536e6c2ff928deaa9d5e1d0eec2e3e025fe32b54c115a87c0",
+        "plot.ipynb": "f1cc5bc8378e891e191f7c46558d4f2cbd6fc2f06cb95b477934b327873b63d1"
+      }
+    },
+    {
+      "number": 6,
+      "directory": "Fig06_negative_source_kernels",
+      "paper_figure": "kernel_real_axis_vs_contour_no_direct.pdf",
+      "paper_figure_sha256": "a402e8147401432bc36d6cee8663dd4e5c592b8744da0f943427ec203e8eb032",
+      "data_files": [
+        "a0p1_ift_direct.csv",
+        "a0p1_qnm_n41.csv",
+        "a0p4_ift_direct.csv",
+        "a0p4_qnm_n41.csv",
+        "a0p7_ift_direct.csv",
+        "a0p7_qnm_n41.csv"
+      ],
+      "sha256": {
+        "data/a0p1_ift_direct.csv": "b1337f96a5ec7c23f3df5289bf9f3ea5fe34ab57f3bdb97e3889aa5a7013af4b",
+        "data/a0p1_qnm_n41.csv": "7057c47b8555cee23fc8e37cff3f86a1668bc4a4f092eee03e9a6dfb00e33449",
+        "data/a0p4_ift_direct.csv": "a62273258ad036fe6607cf08d4ea17cd8802f93d7b57463260b2c6653f388044",
+        "data/a0p4_qnm_n41.csv": "b5f08fdff7f7df6a140bac0df2b0e7d591e594e01ffa92481a5d6e3bae9dad91",
+        "data/a0p7_ift_direct.csv": "ee1e3448e8d8434d95f013b9914fbfd5b277d287958c7a19575af86ec10c5c15",
+        "data/a0p7_qnm_n41.csv": "2b248d3bfd5e3210129c6eb00a0a8692aaf0760c78c41f4c6e8a132f2587639b",
+        "plot.ipynb": "1bcca0f0bd9ee40abcf9045a9951ec5f3d31cbcc0afe3d24d1a733b0cb5045f0"
+      }
+    },
+    {
+      "number": 7,
+      "directory": "Fig07_isco_plunge_trajectories",
+      "paper_figure": "isco_plunge_equatorial.pdf",
+      "paper_figure_sha256": "21b122fde0c02151ffb9ba5607eb0aade3b9a5028e0f49733723782f88eefdb0",
+      "data_files": [
+        "radii.csv",
+        "trajectory_a0p1.csv",
+        "trajectory_a0p4.csv",
+        "trajectory_a0p7.csv"
+      ],
+      "sha256": {
+        "data/radii.csv": "891a302b7f29695b0eb4b6de10c4a9ccf8b2bee2f846cda94aff155f16bc3677",
+        "data/trajectory_a0p1.csv": "26cce2d21a372f714c83976625a8c78c4fc2c7ae80b9f858dd8e9387f21e6221",
+        "data/trajectory_a0p4.csv": "bc3add45cd567f0617e3e0587278c2198e9edbbcd3a8b735ac629ddc76ca1cda",
+        "data/trajectory_a0p7.csv": "fd18b1b85528f6d52daeaa8a6b1b0b87e61e50899b265d6d1e01cf12a4ffbdbd",
+        "plot.ipynb": "3284e3a84680483598fc170374b7b0b438f758c03997a0db2d62235e495c205b"
+      }
+    },
+    {
+      "number": 8,
+      "directory": "Fig08_multispin_plunge_waveforms",
+      "paper_figure": "Kerr_ISCO_Plunge_multispin_l2m2_components_with_OMCY_DW.pdf",
+      "paper_figure_sha256": "900b18ad3d988d9444fa99736a6348ed0f477aeec739cfaa0ef26bbc5096a53b",
+      "data_files": [
+        "a0p1_omcy_dw.csv",
+        "a0p1_waveform.csv",
+        "a0p4_omcy_dw.csv",
+        "a0p4_waveform.csv",
+        "a0p7_omcy_dw.csv",
+        "a0p7_waveform.csv"
+      ],
+      "sha256": {
+        "data/a0p1_omcy_dw.csv": "a01e2afe7978f92c3718bf127c743704014d5bc96f0b1617a71c232754fdba6e",
+        "data/a0p1_waveform.csv": "cb43bec5542750e49fc684828afe7cedd828422b99eaedf1fa881b6ec32d4fb1",
+        "data/a0p4_omcy_dw.csv": "91c5b4d13bad3826499e61aca12cef3c9b7d9fcccd1c98295a0b6f85164cee1b",
+        "data/a0p4_waveform.csv": "a0af87778394d97baa795aa1115cd5b9049d96cbe6744fcfa69abefdc8777ecb",
+        "data/a0p7_omcy_dw.csv": "31cd0945a9ff660455a6f688f42a194cf2e2bdcf8fc90589d09476ca08e8715d",
+        "data/a0p7_waveform.csv": "48e6ff29149db3bb8f9eb3f9d6b00f85a6f821514b51651c930c1b7b49346d3f",
+        "plot.ipynb": "b23034a65f89fcca8a788393cf37b4a621ef3aea34a9e66231f0b48565ad4e7d"
+      }
+    },
+    {
+      "number": 9,
+      "directory": "Fig09_late_time_qnm",
+      "paper_figure": "Kerr_ISCO_Plunge_multispin_l2m2_late_time_qnm.pdf",
+      "paper_figure_sha256": "e659eb56487f392e89b02504ee3d11e7655df9bbc9782b06f6d67d5061174061",
+      "data_files": [
+        "late_time_qnm.csv"
+      ],
+      "sha256": {
+        "data/late_time_qnm.csv": "833a7de8e331ae5bca22215edf445bd8f0be650f7b0b886031f63d7c293f16ef",
+        "plot.ipynb": "bc52b2c780a58dac30785b6b171c399caaa69602e93474809bb40533d2fa638f"
+      }
+    },
+    {
+      "number": 10,
+      "directory": "Fig10_angular_scaling_maps",
+      "paper_figure": "01b_ell2_m_scaling_maps.pdf",
+      "paper_figure_sha256": "9af9bbbbd96fb9fd7b2148ecb924101f1f930b1b1e263ebec7b22f123cd0d4b5",
+      "data_files": [
+        "scaling_map.csv"
+      ],
+      "sha256": {
+        "data/scaling_map.csv": "dcf25486ace376870b852130230d4152865dba65a380a4d11e624861c79bd5b9",
+        "plot.ipynb": "8c4de635d678b22c19268dd176dfd0b7ae06aa831e416c738a24322390587c0c"
+      }
+    },
+    {
+      "number": 11,
+      "directory": "Fig11_qnm_spin_trajectories",
+      "paper_figure": "qnm_spin_trajectories_n0_n41_N41_v2.pdf",
+      "paper_figure_sha256": "30e7e95e8cbb1577b0f2cddd7776d78f36d3131e68a9f6942077cb331376d035",
+      "data_files": [
+        "batlow_colors.csv",
+        "omega_trajectory_segments.csv"
+      ],
+      "sha256": {
+        "data/batlow_colors.csv": "a3427ee170be65ee05eabd5d084f0ffedf6e991567aa68dadbc29f5375e8de4d",
+        "data/omega_trajectory_segments.csv": "d8934fcda3d90e5f5576d37d919c428c56a3d15a55169e28be9465e8fb6a46d3",
+        "plot.ipynb": "893564228431ab415baa688e91192e19d2adaba517bb33b0c9cecf3dba4de922"
+      }
+    },
+    {
+      "number": 12,
+      "directory": "Fig12_angular_sheet_tracks",
+      "paper_figure": "angular_sheet_tracks_n0_n41_cut_N41_v3.pdf",
+      "paper_figure_sha256": "0532f99e0a3f4c158a68c01ba1cae077515d7f38d1378c2a28543d43224229d3",
+      "data_files": [
+        "angular_track_segments.csv",
+        "selected_angular_cut.csv",
+        "spin_markers.csv"
+      ],
+      "sha256": {
+        "data/angular_track_segments.csv": "f619dedc15392637b9e397ee152ea3935c73c6c83314591559b542b6a2d425dd",
+        "data/selected_angular_cut.csv": "c871c612ed81ecca9bb946553dafc4eed245a0b7c83372c9f840ece4e3c3b0bd",
+        "data/spin_markers.csv": "2e13a41384aa2f2b4fea41665714186846892a0a13190582995e16936c3738b4",
+        "plot.ipynb": "afe9155a50f9abaf15789de9d3728f18acde345099e6f1288bd190cf3ae578b7"
+      }
+    },
+    {
+      "number": 13,
+      "directory": "Fig13_positive_source_convergence",
+      "paper_figure": "qnm_overtone_positive_wide_N41_deltaU.pdf",
+      "paper_figure_sha256": "ac0a90cae1aebf0e24c5131ca39d57f5d93de82204df76a3a57dab6468a215ef",
+      "data_files": [
+        "a0p1_convergence.csv",
+        "a0p1_ift.csv",
+        "a0p1_partial_sums.csv",
+        "a0p4_convergence.csv",
+        "a0p4_ift.csv",
+        "a0p4_partial_sums.csv",
+        "a0p7_convergence.csv",
+        "a0p7_ift.csv",
+        "a0p7_partial_sums.csv"
+      ],
+      "sha256": {
+        "data/a0p1_convergence.csv": "8b5cd69d4cc2fe07373d7498abae3f68a8de0733c936853eee20941290c685d8",
+        "data/a0p1_ift.csv": "dad58db3987b05bf2f2a8716121e117678f743d75240e50dd0310b086ce22a04",
+        "data/a0p1_partial_sums.csv": "81f553c5e25a15243675082946db3efffc0c18aa9880f1b8906c1f2a69ecacd9",
+        "data/a0p4_convergence.csv": "033e4567f87157cd573209b592264cb86c7886ca45f8762db24ef9f199878759",
+        "data/a0p4_ift.csv": "61c546bc85cc7364b508639774ff2b8834e57c704ad019ca0655bb9ef926b7c6",
+        "data/a0p4_partial_sums.csv": "424f5d8afd9aebadf70da15ad3f2050f844f531f9b220810b3d1697057d22da0",
+        "data/a0p7_convergence.csv": "62c1170f5268a863b6bce358679fbcc58cc6c2c9bf7066c6a4776c43f6f788f3",
+        "data/a0p7_ift.csv": "433f37a7f755f0f72770618b37bb601c9d62e15ddeeed0ab618c00886bbc1035",
+        "data/a0p7_partial_sums.csv": "6c278aa6840113676f8a19f761ebd35f8561d1062701e2afb1a1d39314741f87",
+        "plot.ipynb": "a7189ee671aaa4b6068eced75179dfc9b8e00c513ae3bf693e2e38201d6b3f6b"
+      }
+    },
+    {
+      "number": 14,
+      "directory": "Fig14_negative_source_convergence",
+      "paper_figure": "qnm_overtone_negative_wide_N41_deltaU.pdf",
+      "paper_figure_sha256": "c1524076b2d958711a71c424fb93e991ca4c8c0e10db9256705994023f7bbcfe",
+      "data_files": [
+        "a0p1_convergence.csv",
+        "a0p1_ift.csv",
+        "a0p1_partial_sums.csv",
+        "a0p4_convergence.csv",
+        "a0p4_ift.csv",
+        "a0p4_partial_sums.csv",
+        "a0p7_convergence.csv",
+        "a0p7_ift.csv",
+        "a0p7_partial_sums.csv"
+      ],
+      "sha256": {
+        "data/a0p1_convergence.csv": "fad802999a87f86a62f9a79a6ca9f0ab31f7a21e5b2404d89523c9cb09e52ab0",
+        "data/a0p1_ift.csv": "f0c9dc8c703c56b74877397ab940e7e40b24993f7529311906471ba983ad0e3a",
+        "data/a0p1_partial_sums.csv": "c1325502477eb8828cb8c51adc3b2902f2c9c2b28d5767d52f6d63f118f85db8",
+        "data/a0p4_convergence.csv": "1eec4c7aef2152326f9db4dd01761e5476a1fb86f88dcecb0ef6dcc45e296d66",
+        "data/a0p4_ift.csv": "4097952a0700f1657b0238faa50aba5d48e9b82ee05479082b62c78b120cac60",
+        "data/a0p4_partial_sums.csv": "efc6721712396d85b24a6a85d11a00a49baa26e0533fd046ea9df0bb3f9d32d9",
+        "data/a0p7_convergence.csv": "744d2d545ba58e62f0234de385ba10c25ec83a03d5309f34026ddd13aa1aa523",
+        "data/a0p7_ift.csv": "e72188d030dd4f23d2b9466bff51ba8c0b42fe7dbf5d8595e24b4f0fc63eff5d",
+        "data/a0p7_partial_sums.csv": "bf925d60b4ba1ada81a7dd172e61bd36248679c3fd7241255ff0c2b1842c0caa",
+        "plot.ipynb": "570a626921f80e7065343618775ba0d26d560217a42decab29937250129bc86e"
+      }
+    }
+  ]
+}
